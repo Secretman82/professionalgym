@@ -1,0 +1,27 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ch.duartesantos.opengym"],
+        "components": [
+          { "/": "/r" },
+          { "/": "/r/" },
+          { "/": "/nfc" },
+          { "/": "/nfc/*" },
+          { "/": "/routines/", "exclude": true },
+          { "/": "/routines/index.html", "exclude": true },
+          { "/": "/routines/submit/*", "exclude": true },
+          { "/": "/routines/api/*", "exclude": true },
+          { "/": "/routines/media/*", "exclude": true },
+          { "/": "/routines/plans/*", "exclude": true },
+          { "/": "/routines/assets/*", "exclude": true },
+          { "/": "/routines/covers/*", "exclude": true },
+          { "/": "/routines/*.json", "exclude": true },
+          { "/": "/routines/*.xml", "exclude": true },
+          { "/": "/routines/*/index.html", "exclude": true },
+          { "/": "/routines/*" }
+        ]
+      }
+    ]
+  }
+}

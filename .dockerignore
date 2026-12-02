@@ -1,0 +1,12 @@
+**/node_modules
+frontend/dist
+media
+data
+.env
+.git
+*.log
+*.apk
+*.idsig
+*.jks
+*.keystore
+frontend/android/app/build

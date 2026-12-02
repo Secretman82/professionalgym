@@ -1,0 +1,10 @@
+/* ProGym website — reference-page styles (the API page). Minimal: the generated page
+   carries its own structure; these rules keep the contents column and cards readable. */
+.side { position: sticky; top: 24px; float: left; width: 240px; margin-right: 40px; }
+.side-label { color: #9aa3b2; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.side-link { display: block; color: #9aa3b2; text-decoration: none; padding: 6px 0; }
+.side-link:hover { color: #e6e9ef; }
+.side-link b { color: #e6e9ef; }
+.eps, .cards, .api-sec { clear: both; }
+.api-sec { margin-bottom: 40px; }
+.api-facts span { margin-right: 16px; color: #9aa3b2; }

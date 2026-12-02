@@ -1,0 +1,22 @@
+/* ProGym website — minimal styles shared by the landing page and the API reference. */
+:root { color-scheme: dark; --bg: #0c0e12; --fg: #e6e9ef; --muted: #9aa3b2; --accent: #a3e635; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header.top { border-bottom: 1px solid #1d222b; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; font-size: 20px; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+nav a:hover { color: var(--fg); }
+main { min-height: 60vh; padding: 48px 0; }
+h1 { font-size: 44px; margin: 0 0 8px; }
+h2 { font-size: 28px; margin: 48px 0 12px; }
+.lead { font-size: 19px; color: var(--muted); max-width: 720px; }
+a { color: var(--accent); }
+.actions { margin: 24px 0; }
+.btn { display: inline-block; border: 1px solid #2a313c; border-radius: 10px; padding: 10px 18px; color: var(--fg); text-decoration: none; margin-right: 10px; }
+.btn:hover { border-color: var(--accent); }
+ul { padding-left: 22px; }
+footer { border-top: 1px solid #1d222b; padding: 24px 0; color: var(--muted); font-size: 14px; }
+footer .links a { color: var(--muted); margin-right: 14px; text-decoration: none; }
+.foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }

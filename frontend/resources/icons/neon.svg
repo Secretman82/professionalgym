@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <!-- openGym app icon "neon", written by scripts/app-icons.mjs (the glyph of resources/icon.svg). -->
+  <rect width="512" height="512" fill="#a3e635"/>
+  <g fill="#0c0e12">
+    <rect x="64" y="242" width="384" height="28"/>
+    <rect x="64" y="212" width="24" height="88"/>
+    <rect x="96" y="186" width="30" height="140"/>
+    <rect x="134" y="160" width="42" height="192"/>
+    <rect x="236" y="224" width="40" height="64"/>
+    <rect x="336" y="160" width="42" height="192"/>
+    <rect x="386" y="186" width="30" height="140"/>
+    <rect x="424" y="212" width="24" height="88"/>
+  </g>
+</svg>

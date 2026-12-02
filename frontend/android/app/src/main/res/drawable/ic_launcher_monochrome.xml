@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/app-icons.mjs: the glyph of resources/icon.svg, for themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M64,242h384v28h-384zM64,212h24v88h-24zM96,186h30v140h-30zM134,160h42v192h-42zM236,224h40v64h-40zM336,160h42v192h-42zM386,186h30v140h-30zM424,212h24v88h-24z" />
+    </group>
+</vector>
