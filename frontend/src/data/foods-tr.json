@@ -1,0 +1,3185 @@
+[
+  {
+    "id": "tr-tavuk-gogsu-cig",
+    "name": "Tavuk Göğsü (Çiğ)",
+    "nameEn": "Chicken Breast (Raw)",
+    "category": "meat",
+    "kcal100": 120,
+    "protein100": 22.5,
+    "carbs100": 0,
+    "fat100": 2.6,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 porsiyon)",
+    "keywords": [
+      "tavuk",
+      "göğüs",
+      "chicken",
+      "breast",
+      "protein",
+      "et"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-tavuk-gogsu-izgara",
+    "name": "Tavuk Göğsü (Haşlanmış / Izgara)",
+    "nameEn": "Chicken Breast (Grilled / Boiled)",
+    "category": "meat",
+    "kcal100": 165,
+    "protein100": 31,
+    "carbs100": 0,
+    "fat100": 3.6,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 porsiyon)",
+    "keywords": [
+      "tavuk",
+      "izgara",
+      "haşlama",
+      "göğüs",
+      "chicken"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-tavuk-but",
+    "name": "Tavuk But (Derisiz, Pişmiş)",
+    "nameEn": "Chicken Thigh (Skinless, Cooked)",
+    "category": "meat",
+    "kcal100": 209,
+    "protein100": 26,
+    "carbs100": 0,
+    "fat100": 10.9,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 adet)",
+    "keywords": [
+      "tavuk",
+      "but",
+      "incik",
+      "pirzola",
+      "chicken",
+      "thigh"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-hindi-gogsu",
+    "name": "Hindi Göğsü (Izgara / Haşlama)",
+    "nameEn": "Turkey Breast (Cooked)",
+    "category": "meat",
+    "kcal100": 135,
+    "protein100": 30,
+    "carbs100": 0,
+    "fat100": 1,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g",
+    "keywords": [
+      "hindi",
+      "göğüs",
+      "turkey",
+      "breast"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-dana-kiyma-yagsiz",
+    "name": "Yağsız Dana Kıyma (%5 Yağ, Pişmiş)",
+    "nameEn": "Lean Ground Beef (5% Fat, Cooked)",
+    "category": "meat",
+    "kcal100": 176,
+    "protein100": 28,
+    "carbs100": 0,
+    "fat100": 6.5,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g",
+    "keywords": [
+      "dana",
+      "kıyma",
+      "et",
+      "beef",
+      "mince",
+      "yağsız"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-dana-bonfile",
+    "name": "Dana Bonfile / Antrikot (Izgara)",
+    "nameEn": "Beef Tenderloin / Sirloin Steak (Grilled)",
+    "category": "meat",
+    "kcal100": 218,
+    "protein100": 27.5,
+    "carbs100": 0,
+    "fat100": 11.5,
+    "fiber100": 0,
+    "servingG": 180,
+    "servingLabel": "180 g (1 dilim)",
+    "keywords": [
+      "dana",
+      "bonfile",
+      "antrikot",
+      "steak",
+      "biftek",
+      "kırmızı et"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-izgara-kofte",
+    "name": "Izgara Köfte (Kasap / İnegöl)",
+    "nameEn": "Turkish Grilled Meatballs (Kofte)",
+    "category": "meat",
+    "kcal100": 245,
+    "protein100": 21,
+    "carbs100": 5.5,
+    "fat100": 15.2,
+    "fiber100": 0.8,
+    "servingG": 160,
+    "servingLabel": "160 g (5 adet)",
+    "keywords": [
+      "köfte",
+      "izgara",
+      "inegöl",
+      "kasap",
+      "kofte",
+      "meatball"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-somon-izgara",
+    "name": "Somon Balığı (Fırın / Izgara)",
+    "nameEn": "Salmon Fillet (Baked / Grilled)",
+    "category": "meat",
+    "kcal100": 208,
+    "protein100": 20.4,
+    "carbs100": 0,
+    "fat100": 13.4,
+    "fiber100": 0,
+    "servingG": 180,
+    "servingLabel": "180 g (1 dilim)",
+    "keywords": [
+      "somon",
+      "balık",
+      "salmon",
+      "fish",
+      "omega"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-ton-baligi-suda",
+    "name": "Ton Balığı (Suda / Light, Süzülmüş)",
+    "nameEn": "Canned Tuna in Water (Drained)",
+    "category": "meat",
+    "kcal100": 116,
+    "protein100": 25.5,
+    "carbs100": 0,
+    "fat100": 1,
+    "fiber100": 0,
+    "servingG": 100,
+    "servingLabel": "100 g (1 kutu süzülmüş)",
+    "barcode": "8690526014210",
+    "keywords": [
+      "ton",
+      "balık",
+      "dardanel",
+      "tuna",
+      "konserve",
+      "light"
+    ],
+    "sodium100": 360
+  },
+  {
+    "id": "tr-ton-baligi-yagda",
+    "name": "Ton Balığı (Zeytinyağlı, Süzülmüş)",
+    "nameEn": "Canned Tuna in Olive Oil (Drained)",
+    "category": "meat",
+    "kcal100": 198,
+    "protein100": 24,
+    "carbs100": 0,
+    "fat100": 11,
+    "fiber100": 0,
+    "servingG": 100,
+    "servingLabel": "100 g (1 kutu süzülmüş)",
+    "barcode": "8690526014227",
+    "keywords": [
+      "ton",
+      "balık",
+      "zeytinyağlı",
+      "tuna"
+    ],
+    "sodium100": 360
+  },
+  {
+    "id": "tr-levrek-cipura",
+    "name": "Levrek / Çipura (Fırın / Izgara)",
+    "nameEn": "Sea Bass / Sea Bream (Grilled)",
+    "category": "meat",
+    "kcal100": 124,
+    "protein100": 23.6,
+    "carbs100": 0,
+    "fat100": 2.6,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 porsiyon)",
+    "keywords": [
+      "levrek",
+      "çipura",
+      "balık",
+      "sea bass",
+      "sea bream"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-yumurta-tam",
+    "name": "Haşlanmış Yumurta (Tam - Büyük Boy)",
+    "nameEn": "Whole Egg (Boiled, Large)",
+    "category": "dairy",
+    "kcal100": 155,
+    "protein100": 12.6,
+    "carbs100": 1.1,
+    "fat100": 10.6,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (1 adet büyük)",
+    "keywords": [
+      "yumurta",
+      "haşlanmış",
+      "egg",
+      "kahvaltı"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-yumurta-aki",
+    "name": "Yumurta Akı (Beyazı)",
+    "nameEn": "Egg White",
+    "category": "dairy",
+    "kcal100": 52,
+    "protein100": 10.9,
+    "carbs100": 0.7,
+    "fat100": 0.2,
+    "fiber100": 0,
+    "servingG": 100,
+    "servingLabel": "100 g (~3 adet ak)",
+    "keywords": [
+      "yumurta",
+      "akı",
+      "beyazı",
+      "egg white",
+      "protein"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-lor-peyniri",
+    "name": "Lor Peyniri (Kahvaltılık / Böreklik)",
+    "nameEn": "Turkish Whey Curd Cheese (Lor Peyniri)",
+    "category": "dairy",
+    "kcal100": 105,
+    "protein100": 17.5,
+    "carbs100": 3.2,
+    "fat100": 2.2,
+    "fiber100": 0,
+    "servingG": 100,
+    "servingLabel": "100 g (1 kase)",
+    "barcode": "8690504011101",
+    "keywords": [
+      "lor",
+      "peynir",
+      "cheese",
+      "curd",
+      "diyet",
+      "sporcu"
+    ],
+    "sodium100": 140
+  },
+  {
+    "id": "tr-suzme-peynir",
+    "name": "Süzme Peynir (Tam Yağlı)",
+    "nameEn": "Turkish Strained White Cheese (Suzme Peynir)",
+    "category": "dairy",
+    "kcal100": 241,
+    "protein100": 16,
+    "carbs100": 3.8,
+    "fat100": 18,
+    "fiber100": 0,
+    "servingG": 50,
+    "servingLabel": "50 g (2 dilim)",
+    "barcode": "8690504012344",
+    "keywords": [
+      "süzme",
+      "peynir",
+      "sütaş",
+      "içim",
+      "cheese"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-suzme-peynir-light",
+    "name": "Süzme Peynir (Light / Az Yağlı)",
+    "nameEn": "Light Strained White Cheese",
+    "category": "dairy",
+    "kcal100": 152,
+    "protein100": 19,
+    "carbs100": 4.2,
+    "fat100": 6.5,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (2 dilim)",
+    "barcode": "8690504012351",
+    "keywords": [
+      "süzme",
+      "peynir",
+      "light",
+      "diyet"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-beyaz-peynir",
+    "name": "Ezine / Tam Yağlı Beyaz Peynir",
+    "nameEn": "Turkish Feta / Ezine White Cheese",
+    "category": "dairy",
+    "kcal100": 264,
+    "protein100": 17.2,
+    "carbs100": 1.8,
+    "fat100": 21,
+    "fiber100": 0,
+    "servingG": 40,
+    "servingLabel": "40 g (1 kibrit kutusu)",
+    "keywords": [
+      "beyaz",
+      "peynir",
+      "ezine",
+      "feta",
+      "kahvaltı"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-kasar-peyniri",
+    "name": "Taze Kaşar Peyniri",
+    "nameEn": "Turkish Kashar Cheese",
+    "category": "dairy",
+    "kcal100": 353,
+    "protein100": 25,
+    "carbs100": 1.5,
+    "fat100": 27.5,
+    "fiber100": 0,
+    "servingG": 30,
+    "servingLabel": "30 g (1 ince dilim)",
+    "barcode": "8690504013211",
+    "keywords": [
+      "kaşar",
+      "peynir",
+      "kashar",
+      "tost"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-labne",
+    "name": "Labne Peyniri",
+    "nameEn": "Labneh Cream Cheese",
+    "category": "dairy",
+    "kcal100": 205,
+    "protein100": 6.5,
+    "carbs100": 4.5,
+    "fat100": 18,
+    "fiber100": 0,
+    "servingG": 30,
+    "servingLabel": "30 g (1 yemek kaşığı)",
+    "keywords": [
+      "labne",
+      "peynir",
+      "krem"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-yogurt-tam",
+    "name": "Yoğurt (Tam Yağlı / Ev Yoğurdu)",
+    "nameEn": "Plain Yogurt (Full Fat)",
+    "category": "dairy",
+    "kcal100": 66,
+    "protein100": 3.8,
+    "carbs100": 4.7,
+    "fat100": 3.5,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 kase)",
+    "barcode": "8690504021001",
+    "keywords": [
+      "yoğurt",
+      "yogurt",
+      "ev yoğurdu"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-suzme-yogurt",
+    "name": "Süzme Yoğurt (Yüksek Proteinli)",
+    "nameEn": "Strained Greek-Style Yogurt (Suzme Yogurt)",
+    "category": "dairy",
+    "kcal100": 112,
+    "protein100": 9.2,
+    "carbs100": 4.2,
+    "fat100": 6.4,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 kase)",
+    "barcode": "8690504021056",
+    "keywords": [
+      "süzme",
+      "yoğurt",
+      "greek",
+      "yogurt",
+      "protein"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-kefir-sade",
+    "name": "Kefir (Sade)",
+    "nameEn": "Plain Kefir",
+    "category": "dairy",
+    "kcal100": 58,
+    "protein100": 3.2,
+    "carbs100": 4.2,
+    "fat100": 3,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 ml (1 su bardağı)",
+    "barcode": "8690572001127",
+    "keywords": [
+      "kefir",
+      "probiyotik",
+      "altınkılıç",
+      "içim"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-ayran",
+    "name": "Ayran",
+    "nameEn": "Turkish Ayran (Salted Yogurt Drink)",
+    "category": "dairy",
+    "kcal100": 37,
+    "protein100": 2,
+    "carbs100": 2.7,
+    "fat100": 2,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 ml (1 bardak)",
+    "barcode": "8690504031000",
+    "keywords": [
+      "ayran",
+      "içecek",
+      "yoğurt"
+    ],
+    "sodium100": 260
+  },
+  {
+    "id": "tr-sut-yarim-yagli",
+    "name": "Süt (Yarım Yağlı / Laktozsuz)",
+    "nameEn": "Semi-Skimmed / Lactose-Free Milk",
+    "category": "dairy",
+    "kcal100": 47,
+    "protein100": 3.3,
+    "carbs100": 4.8,
+    "fat100": 1.5,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 ml (1 su bardağı)",
+    "barcode": "8690504041009",
+    "keywords": [
+      "süt",
+      "laktozsuz",
+      "milk"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-sut-tam-yagli",
+    "name": "Süt (Tam Yağlı)",
+    "nameEn": "Whole Milk",
+    "category": "dairy",
+    "kcal100": 62,
+    "protein100": 3.2,
+    "carbs100": 4.7,
+    "fat100": 3.4,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 ml (1 su bardağı)",
+    "keywords": [
+      "süt",
+      "tam yağlı",
+      "whole milk"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-yulaf-ezmesi",
+    "name": "Yulaf Ezmesi (Sade)",
+    "nameEn": "Rolled Oats / Oatmeal",
+    "category": "grain",
+    "kcal100": 370,
+    "protein100": 13.5,
+    "carbs100": 60,
+    "fat100": 7,
+    "fiber100": 10,
+    "servingG": 60,
+    "servingLabel": "60 g (~6 yemek kaşığı)",
+    "barcode": "8690526098111",
+    "keywords": [
+      "yulaf",
+      "ezmesi",
+      "oats",
+      "eti",
+      "lifalif",
+      "kahvaltı"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-pirinc-pilavi",
+    "name": "Pirinç Pilavı (Pişmiş, Az Yağlı)",
+    "nameEn": "Turkish Cooked White Rice Pilaf",
+    "category": "grain",
+    "kcal100": 148,
+    "protein100": 2.7,
+    "carbs100": 28.5,
+    "fat100": 2.6,
+    "fiber100": 0.4,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "pirinç",
+      "pilav",
+      "rice",
+      "baldo",
+      "karbonhidrat"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-basmati-pismis",
+    "name": "Basmati Pirinç (Haşlanmış / Lapası)",
+    "nameEn": "Basmati Rice (Boiled, Oil-Free)",
+    "category": "grain",
+    "kcal100": 121,
+    "protein100": 3.5,
+    "carbs100": 25.2,
+    "fat100": 0.4,
+    "fiber100": 0.4,
+    "servingG": 200,
+    "servingLabel": "200 g (1 sporcu porsiyonu)",
+    "keywords": [
+      "basmati",
+      "pirinç",
+      "lapa",
+      "pilav",
+      "rice"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-basmati-cig",
+    "name": "Basmati Pirinç (Çiğ / Kuru)",
+    "nameEn": "Basmati Rice (Raw / Dry)",
+    "category": "grain",
+    "kcal100": 354,
+    "protein100": 9,
+    "carbs100": 77,
+    "fat100": 0.9,
+    "fiber100": 1.2,
+    "servingG": 100,
+    "servingLabel": "100 g (kuru tartım)",
+    "barcode": "8690804003110",
+    "keywords": [
+      "basmati",
+      "pirinç",
+      "çiğ",
+      "kuru",
+      "reis"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-bulgur-pilavi",
+    "name": "Bulgur Pilavı (Pişmiş)",
+    "nameEn": "Turkish Cooked Bulgur Wheat Pilaf",
+    "category": "grain",
+    "kcal100": 132,
+    "protein100": 3.8,
+    "carbs100": 23.5,
+    "fat100": 2.4,
+    "fiber100": 4.5,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "bulgur",
+      "pilav",
+      "meyhane"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-makarna-haslanmis",
+    "name": "Makarna (Haşlanmış, Sade)",
+    "nameEn": "Boiled Pasta",
+    "category": "grain",
+    "kcal100": 157,
+    "protein100": 5.8,
+    "carbs100": 30.9,
+    "fat100": 0.9,
+    "fiber100": 1.8,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "makarna",
+      "pasta",
+      "barilla",
+      "filiz",
+      "nuhun ankara"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-tam-bugday-ekmegi",
+    "name": "Tam Buğday Ekmeği",
+    "nameEn": "Whole Wheat Bread",
+    "category": "grain",
+    "kcal100": 247,
+    "protein100": 10.5,
+    "carbs100": 43,
+    "fat100": 3.2,
+    "fiber100": 7,
+    "servingG": 30,
+    "servingLabel": "30 g (1 dilim)",
+    "barcode": "8690698001018",
+    "keywords": [
+      "ekmek",
+      "tam buğday",
+      "uno",
+      "bread",
+      "dilim"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-beyaz-ekmek",
+    "name": "Beyaz Fırın Ekmeği",
+    "nameEn": "Turkish White Bakery Bread",
+    "category": "grain",
+    "kcal100": 265,
+    "protein100": 8.8,
+    "carbs100": 51,
+    "fat100": 1.6,
+    "fiber100": 2.7,
+    "servingG": 25,
+    "servingLabel": "25 g (1 ince dilim)",
+    "keywords": [
+      "ekmek",
+      "beyaz",
+      "somun",
+      "bread"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-cavdar-ekmegi",
+    "name": "Çavdar Ekmeği",
+    "nameEn": "Rye Bread",
+    "category": "grain",
+    "kcal100": 250,
+    "protein100": 8.5,
+    "carbs100": 48,
+    "fat100": 2.2,
+    "fiber100": 6.5,
+    "servingG": 35,
+    "servingLabel": "35 g (1 dilim)",
+    "keywords": [
+      "çavdar",
+      "ekmek",
+      "rye",
+      "bread"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-lavas",
+    "name": "Lavaş / Tortilla (Tam Buğday)",
+    "nameEn": "Lavash / Whole Wheat Tortilla Wrap",
+    "category": "grain",
+    "kcal100": 295,
+    "protein100": 8.5,
+    "carbs100": 52,
+    "fat100": 5.5,
+    "fiber100": 4.2,
+    "servingG": 60,
+    "servingLabel": "60 g (1 adet)",
+    "keywords": [
+      "lavaş",
+      "tortilla",
+      "dürüm",
+      "wrap"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-patates-haslanmis",
+    "name": "Patates (Haşlanmış / Fırın)",
+    "nameEn": "Boiled / Baked Potato",
+    "category": "grain",
+    "kcal100": 87,
+    "protein100": 1.9,
+    "carbs100": 20.1,
+    "fat100": 0.1,
+    "fiber100": 1.8,
+    "servingG": 200,
+    "servingLabel": "200 g (1 orta-büyük boy)",
+    "keywords": [
+      "patates",
+      "haşlanmış",
+      "fırın",
+      "potato"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-tatli-patates",
+    "name": "Tatlı Patates (Fırınlanmış)",
+    "nameEn": "Baked Sweet Potato",
+    "category": "grain",
+    "kcal100": 90,
+    "protein100": 2,
+    "carbs100": 20.7,
+    "fat100": 0.2,
+    "fiber100": 3.3,
+    "servingG": 200,
+    "servingLabel": "200 g (1 adet)",
+    "keywords": [
+      "tatlı",
+      "patates",
+      "sweet potato"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-pirinc-patlagi",
+    "name": "Pirinç Patlağı (Karabuğday / Pirinç Keki)",
+    "nameEn": "Puffed Rice Cake",
+    "category": "grain",
+    "kcal100": 385,
+    "protein100": 8,
+    "carbs100": 81,
+    "fat100": 2.8,
+    "fiber100": 3.5,
+    "servingG": 20,
+    "servingLabel": "20 g (2 adet)",
+    "barcode": "8690526077314",
+    "keywords": [
+      "pirinç",
+      "patlağı",
+      "rice cake",
+      "eti",
+      "form"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-pirinc-unu",
+    "name": "Sporcu Pirinç Unu (Kreması)",
+    "nameEn": "Cream of Rice / Rice Flour",
+    "category": "grain",
+    "kcal100": 366,
+    "protein100": 6.5,
+    "carbs100": 80,
+    "fat100": 1.4,
+    "fiber100": 2.4,
+    "servingG": 50,
+    "servingLabel": "50 g (1 ölçek)",
+    "keywords": [
+      "pirinç unu",
+      "cream of rice",
+      "pre workout"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-mercimek-corbasi",
+    "name": "Mercimek Çorbası",
+    "nameEn": "Turkish Red Lentil Soup (Mercimek Corbasi)",
+    "category": "dish",
+    "kcal100": 68,
+    "protein100": 3.8,
+    "carbs100": 9.5,
+    "fat100": 1.6,
+    "fiber100": 2.2,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "mercimek",
+      "çorba",
+      "soup",
+      "lentil",
+      "ev yemeği"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-ezogelin-corbasi",
+    "name": "Ezogelin Çorbası",
+    "nameEn": "Turkish Ezogelin Soup",
+    "category": "dish",
+    "kcal100": 72,
+    "protein100": 3.5,
+    "carbs100": 10.8,
+    "fat100": 1.6,
+    "fiber100": 2,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "ezogelin",
+      "çorba",
+      "soup"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kuru-fasulye",
+    "name": "Kuru Fasulye Yemeği (Etsiz / Zeytinyağlı)",
+    "nameEn": "Turkish White Bean Stew (Kuru Fasulye)",
+    "category": "dish",
+    "kcal100": 138,
+    "protein100": 7.6,
+    "carbs100": 19.5,
+    "fat100": 3.2,
+    "fiber100": 6.4,
+    "servingG": 220,
+    "servingLabel": "220 g (1 tabak)",
+    "keywords": [
+      "kuru",
+      "fasulye",
+      "baklagil",
+      "ev yemeği",
+      "beans"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-nohut-yemegi",
+    "name": "Nohut Yemeği (Pişmiş)",
+    "nameEn": "Turkish Chickpea Stew (Nohut)",
+    "category": "dish",
+    "kcal100": 152,
+    "protein100": 7.8,
+    "carbs100": 22,
+    "fat100": 3.6,
+    "fiber100": 5.8,
+    "servingG": 220,
+    "servingLabel": "220 g (1 tabak)",
+    "keywords": [
+      "nohut",
+      "baklagil",
+      "chickpea",
+      "ev yemeği"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-yesil-mercimek",
+    "name": "Yeşil Mercimek Yemeği / Haşlaması",
+    "nameEn": "Cooked Green Lentils",
+    "category": "dish",
+    "kcal100": 116,
+    "protein100": 9,
+    "carbs100": 20.1,
+    "fat100": 0.4,
+    "fiber100": 7.9,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "yeşil",
+      "mercimek",
+      "kara şimşek",
+      "lentils"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kiymali-ispanak",
+    "name": "Kıymalı Ispanak Yemeği",
+    "nameEn": "Turkish Spinach with Minced Beef",
+    "category": "dish",
+    "kcal100": 88,
+    "protein100": 6.2,
+    "carbs100": 4.5,
+    "fat100": 5,
+    "fiber100": 2.4,
+    "servingG": 220,
+    "servingLabel": "220 g (1 tabak)",
+    "keywords": [
+      "ıspanak",
+      "kıymalı",
+      "sebze",
+      "spinach"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-zeytinyagli-fasulye",
+    "name": "Zeytinyağlı Taze Fasulye",
+    "nameEn": "Green Beans in Olive Oil",
+    "category": "dish",
+    "kcal100": 65,
+    "protein100": 1.8,
+    "carbs100": 6.5,
+    "fat100": 3.5,
+    "fiber100": 2.8,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "taze fasulye",
+      "zeytinyağlı",
+      "sebze"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-karniyarik",
+    "name": "Karnıyarık (Fırınlanmış)",
+    "nameEn": "Stuffed Eggplant with Minced Beef (Karniyarik)",
+    "category": "dish",
+    "kcal100": 125,
+    "protein100": 6.8,
+    "carbs100": 6.2,
+    "fat100": 8,
+    "fiber100": 2.6,
+    "servingG": 220,
+    "servingLabel": "220 g (1 adet)",
+    "keywords": [
+      "karnıyarık",
+      "patlıcan",
+      "kıymalı"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-menemen",
+    "name": "Menemen (2 Yumurtalı)",
+    "nameEn": "Turkish Menemen (Eggs with Tomato & Peppers)",
+    "category": "dish",
+    "kcal100": 115,
+    "protein100": 6.8,
+    "carbs100": 4.2,
+    "fat100": 7.8,
+    "fiber100": 1.1,
+    "servingG": 220,
+    "servingLabel": "220 g (1 porsiyon)",
+    "keywords": [
+      "menemen",
+      "yumurta",
+      "kahvaltı"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-lahmacun",
+    "name": "Lahmacun",
+    "nameEn": "Turkish Lahmacun",
+    "category": "dish",
+    "kcal100": 212,
+    "protein100": 10.5,
+    "carbs100": 26,
+    "fat100": 7.2,
+    "fiber100": 2.1,
+    "servingG": 130,
+    "servingLabel": "130 g (1 adet)",
+    "keywords": [
+      "lahmacun",
+      "kebap"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kiymali-pide",
+    "name": "Kıymalı / Kaşarlı Pide",
+    "nameEn": "Turkish Pide with Minced Meat & Cheese",
+    "category": "dish",
+    "kcal100": 248,
+    "protein100": 12.2,
+    "carbs100": 28.5,
+    "fat100": 9.4,
+    "fiber100": 1.6,
+    "servingG": 250,
+    "servingLabel": "250 g (1 porsiyon)",
+    "keywords": [
+      "pide",
+      "kıymalı",
+      "kaşarlı",
+      "kuşbaşılı"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-et-doner",
+    "name": "Yaprak Et Döner (Porsiyon / Ekmeksiz)",
+    "nameEn": "Turkish Beef Doner Kebab (Meat Only)",
+    "category": "dish",
+    "kcal100": 235,
+    "protein100": 25,
+    "carbs100": 1,
+    "fat100": 14.5,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 porsiyon et)",
+    "keywords": [
+      "döner",
+      "et döner",
+      "iskender",
+      "kebap"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-cig-kofte",
+    "name": "Çiğ Köfte (Etsiz / Bulgurlu)",
+    "nameEn": "Turkish Meatless Cig Kofte (Bulgur Patty)",
+    "category": "dish",
+    "kcal100": 182,
+    "protein100": 4.2,
+    "carbs100": 32,
+    "fat100": 4,
+    "fiber100": 4.8,
+    "servingG": 150,
+    "servingLabel": "150 g (~6 sıkım)",
+    "keywords": [
+      "çiğ köfte",
+      "cig kofte",
+      "bulgur"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-zeytinyagi",
+    "name": "Sızma Zeytinyağı",
+    "nameEn": "Extra Virgin Olive Oil",
+    "category": "fat",
+    "kcal100": 884,
+    "protein100": 0,
+    "carbs100": 0,
+    "fat100": 100,
+    "fiber100": 0,
+    "servingG": 10,
+    "servingLabel": "10 g (1 yemek kaşığı)",
+    "barcode": "8690511001003",
+    "keywords": [
+      "zeytinyağı",
+      "yağ",
+      "olive oil",
+      "komili",
+      "tariş"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-tereyagi",
+    "name": "Tereyağı",
+    "nameEn": "Butter",
+    "category": "fat",
+    "kcal100": 717,
+    "protein100": 0.9,
+    "carbs100": 0.1,
+    "fat100": 81.1,
+    "fiber100": 0,
+    "servingG": 10,
+    "servingLabel": "10 g (1 tatlı kaşığı)",
+    "keywords": [
+      "tereyağı",
+      "butter",
+      "yağ"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-tahin",
+    "name": "Tahin (Susam Ezmesi)",
+    "nameEn": "Tahini (Sesame Paste)",
+    "category": "fat",
+    "kcal100": 595,
+    "protein100": 17,
+    "carbs100": 21,
+    "fat100": 53.8,
+    "fiber100": 9.3,
+    "servingG": 20,
+    "servingLabel": "20 g (1 yemek kaşığı)",
+    "barcode": "8690712001000",
+    "keywords": [
+      "tahin",
+      "susam",
+      "tahini",
+      "koska"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-fistik-ezmesi",
+    "name": "Fıstık Ezmesi (%100 Şekersiz)",
+    "nameEn": "Natural Peanut Butter (100%)",
+    "category": "fat",
+    "kcal100": 588,
+    "protein100": 25.8,
+    "carbs100": 16,
+    "fat100": 50,
+    "fiber100": 8,
+    "servingG": 25,
+    "servingLabel": "25 g (1 tepeleme tatlı kaşığı)",
+    "barcode": "8690526055114",
+    "keywords": [
+      "fıstık",
+      "ezmesi",
+      "peanut butter",
+      "züber",
+      "fit"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-cig-badem",
+    "name": "Çiğ Badem",
+    "nameEn": "Raw Almonds",
+    "category": "fat",
+    "kcal100": 579,
+    "protein100": 21.2,
+    "carbs100": 21.6,
+    "fat100": 49.9,
+    "fiber100": 12.5,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç / ~25 adet)",
+    "barcode": "8690624001013",
+    "keywords": [
+      "badem",
+      "çiğ",
+      "kuruyemiş",
+      "almond",
+      "tadim"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-ceviz-ici",
+    "name": "Ceviz İçi",
+    "nameEn": "Walnuts",
+    "category": "fat",
+    "kcal100": 654,
+    "protein100": 15.2,
+    "carbs100": 13.7,
+    "fat100": 65.2,
+    "fiber100": 6.7,
+    "servingG": 25,
+    "servingLabel": "25 g (~5 tam ceviz)",
+    "keywords": [
+      "ceviz",
+      "kuruyemiş",
+      "walnut",
+      "omega"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-findik",
+    "name": "Çiğ Fındık İçi (Giresun / Ordu)",
+    "nameEn": "Raw Hazelnuts",
+    "category": "fat",
+    "kcal100": 628,
+    "protein100": 15,
+    "carbs100": 16.7,
+    "fat100": 60.8,
+    "fiber100": 9.7,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "barcode": "8690624001020",
+    "keywords": [
+      "fındık",
+      "kuruyemiş",
+      "hazelnut"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-siyah-zeytin",
+    "name": "Siyah / Yeşil Zeytin",
+    "nameEn": "Black / Green Olives",
+    "category": "fat",
+    "kcal100": 175,
+    "protein100": 1.2,
+    "carbs100": 3.8,
+    "fat100": 16.5,
+    "fiber100": 3.2,
+    "servingG": 30,
+    "servingLabel": "30 g (~7-8 adet)",
+    "barcode": "8690635001002",
+    "keywords": [
+      "zeytin",
+      "marmarabirlik",
+      "olive",
+      "kahvaltı"
+    ],
+    "sodium100": 1450
+  },
+  {
+    "id": "tr-avokado",
+    "name": "Avokado",
+    "nameEn": "Avocado",
+    "category": "fat",
+    "kcal100": 160,
+    "protein100": 2,
+    "carbs100": 8.5,
+    "fat100": 14.7,
+    "fiber100": 6.7,
+    "servingG": 100,
+    "servingLabel": "100 g (yarım büyük boy)",
+    "keywords": [
+      "avokado",
+      "avocado",
+      "yağ"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-muz",
+    "name": "Muz (Yerli / İthal)",
+    "nameEn": "Banana",
+    "category": "fruit",
+    "kcal100": 89,
+    "protein100": 1.1,
+    "carbs100": 22.8,
+    "fat100": 0.3,
+    "fiber100": 2.6,
+    "servingG": 120,
+    "servingLabel": "120 g (1 orta boy)",
+    "keywords": [
+      "muz",
+      "banana",
+      "meyve",
+      "pre workout"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-elma",
+    "name": "Elma (Amasya / Yeşil / Kırmızı)",
+    "nameEn": "Apple",
+    "category": "fruit",
+    "kcal100": 52,
+    "protein100": 0.3,
+    "carbs100": 13.8,
+    "fat100": 0.2,
+    "fiber100": 2.4,
+    "servingG": 150,
+    "servingLabel": "150 g (1 orta boy)",
+    "keywords": [
+      "elma",
+      "apple",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-hurma",
+    "name": "Hurma (Medine / Kudüs)",
+    "nameEn": "Medjool / pitted Dates",
+    "category": "fruit",
+    "kcal100": 277,
+    "protein100": 1.8,
+    "carbs100": 75,
+    "fat100": 0.2,
+    "fiber100": 6.7,
+    "servingG": 30,
+    "servingLabel": "30 g (3 adet)",
+    "keywords": [
+      "hurma",
+      "date",
+      "kuru meyve",
+      "oruç"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-whey-protein",
+    "name": "Whey Protein Tozu (WPC80 / İzole)",
+    "nameEn": "Whey Protein Powder",
+    "category": "supplement",
+    "kcal100": 392,
+    "protein100": 78,
+    "carbs100": 6.5,
+    "fat100": 5.5,
+    "fiber100": 0.5,
+    "servingG": 30,
+    "servingLabel": "30 g (1 ölçek)",
+    "barcode": "8690999001007",
+    "keywords": [
+      "whey",
+      "protein",
+      "tozu",
+      "hardline",
+      "hiq",
+      "supplementler",
+      "ölçek"
+    ],
+    "sodium100": 220
+  },
+  {
+    "id": "tr-kazein-protein",
+    "name": "Misellar Kazein Protein Tozu",
+    "nameEn": "Micellar Casein Protein Powder",
+    "category": "supplement",
+    "kcal100": 365,
+    "protein100": 76,
+    "carbs100": 7,
+    "fat100": 3,
+    "fiber100": 0.5,
+    "servingG": 30,
+    "servingLabel": "30 g (1 ölçek)",
+    "barcode": "8690999001014",
+    "keywords": [
+      "kazein",
+      "casein",
+      "protein",
+      "gece"
+    ],
+    "sodium100": 220
+  },
+  {
+    "id": "tr-mass-gainer",
+    "name": "Mass Gainer (Karbonhidrat & Protein Tozu)",
+    "nameEn": "Mass Gainer Powder",
+    "category": "supplement",
+    "kcal100": 384,
+    "protein100": 20,
+    "carbs100": 71,
+    "fat100": 2.2,
+    "fiber100": 1.2,
+    "servingG": 100,
+    "servingLabel": "100 g (2 ölçek)",
+    "barcode": "8690999001021",
+    "keywords": [
+      "gainer",
+      "kilo",
+      "bulk",
+      "karbonhidrat"
+    ],
+    "sodium100": 220
+  },
+  {
+    "id": "tr-tarhana-corbasi",
+    "name": "Tarhana Çorbası",
+    "nameEn": "Tarhana Soup",
+    "category": "dish",
+    "kcal100": 68,
+    "protein100": 2.8,
+    "carbs100": 10.2,
+    "fat100": 1.8,
+    "fiber100": 1.2,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "tarhana",
+      "çorba",
+      "ev yemeği",
+      "soup"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-yayla-corbasi",
+    "name": "Yayla Çorbası (Yoğurtlu)",
+    "nameEn": "Yogurt Rice Soup (Yayla)",
+    "category": "dish",
+    "kcal100": 58,
+    "protein100": 2.4,
+    "carbs100": 7.5,
+    "fat100": 2,
+    "fiber100": 0.4,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "yayla",
+      "yoğurt",
+      "çorba",
+      "soup"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-sehriye-corbasi",
+    "name": "Tavuk Suyu Şehriye Çorbası",
+    "nameEn": "Chicken Orzo Soup",
+    "category": "dish",
+    "kcal100": 54,
+    "protein100": 3.5,
+    "carbs100": 7.2,
+    "fat100": 1.2,
+    "fiber100": 0.5,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "şehriye",
+      "tavuk suyu",
+      "çorba"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-domates-corbasi",
+    "name": "Domates Çorbası (Kaşarlı)",
+    "nameEn": "Tomato Soup",
+    "category": "dish",
+    "kcal100": 52,
+    "protein100": 1.8,
+    "carbs100": 7,
+    "fat100": 1.8,
+    "fiber100": 0.9,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "domates",
+      "çorba",
+      "tomato"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-iskembe-corbasi",
+    "name": "İşkembe Çorbası",
+    "nameEn": "Tripe Soup (Iskembe)",
+    "category": "dish",
+    "kcal100": 85,
+    "protein100": 9.2,
+    "carbs100": 3.5,
+    "fat100": 3.8,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "işkembe",
+      "kelle paça",
+      "çorba",
+      "kolajen"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kelle-paca",
+    "name": "Kelle Paça Çorbası",
+    "nameEn": "Head & Trotter Soup (Kelle Paca)",
+    "category": "dish",
+    "kcal100": 118,
+    "protein100": 12.5,
+    "carbs100": 2.8,
+    "fat100": 6.4,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 g (1 kase)",
+    "keywords": [
+      "kelle",
+      "paça",
+      "çorba",
+      "kolajen"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-imam-bayildi",
+    "name": "İmam Bayıldı (Zeytinyağlı)",
+    "nameEn": "Olive Oil Stuffed Eggplant (Imam Bayildi)",
+    "category": "dish",
+    "kcal100": 96,
+    "protein100": 1.6,
+    "carbs100": 8.2,
+    "fat100": 6.4,
+    "fiber100": 2.8,
+    "servingG": 220,
+    "servingLabel": "220 g (1 porsiyon)",
+    "keywords": [
+      "imam bayıldı",
+      "patlıcan",
+      "zeytinyağlı"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-tas-kebabi",
+    "name": "Tas Kebabı (Dana Etli)",
+    "nameEn": "Turkish Beef Stew (Tas Kebabi)",
+    "category": "dish",
+    "kcal100": 146,
+    "protein100": 14.8,
+    "carbs100": 5.2,
+    "fat100": 7.4,
+    "fiber100": 1,
+    "servingG": 250,
+    "servingLabel": "250 g (1 porsiyon)",
+    "keywords": [
+      "tas kebabı",
+      "dana",
+      "et yemeği",
+      "güveç"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-orman-kebabi",
+    "name": "Orman Kebabı (Sebzeli Dana)",
+    "nameEn": "Beef & Vegetable Stew (Orman Kebabi)",
+    "category": "dish",
+    "kcal100": 132,
+    "protein100": 12.2,
+    "carbs100": 7.8,
+    "fat100": 5.8,
+    "fiber100": 1.6,
+    "servingG": 250,
+    "servingLabel": "250 g (1 porsiyon)",
+    "keywords": [
+      "orman kebabı",
+      "bezelye",
+      "etli"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-tavuk-sote",
+    "name": "Tavuk Sote (Sebzeli)",
+    "nameEn": "Chicken Saute with Peppers & Tomatoes",
+    "category": "dish",
+    "kcal100": 124,
+    "protein100": 16.5,
+    "carbs100": 4.2,
+    "fat100": 4.6,
+    "fiber100": 1.1,
+    "servingG": 250,
+    "servingLabel": "250 g (1 porsiyon)",
+    "keywords": [
+      "tavuk sote",
+      "tavuk",
+      "ev yemeği"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-et-sote",
+    "name": "Et Sote (Dana Kuşbaşı)",
+    "nameEn": "Beef Saute",
+    "category": "dish",
+    "kcal100": 158,
+    "protein100": 17.4,
+    "carbs100": 3.8,
+    "fat100": 8.2,
+    "fiber100": 0.9,
+    "servingG": 220,
+    "servingLabel": "220 g (1 porsiyon)",
+    "keywords": [
+      "et sote",
+      "dana",
+      "kuşbaşı"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-izmir-kofte",
+    "name": "İzmir Köfte (Patatesli Fırın)",
+    "nameEn": "Baked Meatballs & Potatoes (Izmir Kofte)",
+    "category": "dish",
+    "kcal100": 148,
+    "protein100": 10.4,
+    "carbs100": 9.8,
+    "fat100": 7.6,
+    "fiber100": 1.4,
+    "servingG": 250,
+    "servingLabel": "250 g (1 porsiyon)",
+    "keywords": [
+      "izmir köfte",
+      "köfte",
+      "patates",
+      "fırın"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-sulu-kofte",
+    "name": "Ekşili Sulu Köfte",
+    "nameEn": "Turkish Meatball Stew (Sulu Kofte)",
+    "category": "dish",
+    "kcal100": 118,
+    "protein100": 8.6,
+    "carbs100": 9.2,
+    "fat100": 5.2,
+    "fiber100": 1.2,
+    "servingG": 250,
+    "servingLabel": "250 g (1 tabak)",
+    "keywords": [
+      "sulu köfte",
+      "köfte",
+      "ev yemeği"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kadinbudu-kofte",
+    "name": "Kadınbudu Köfte",
+    "nameEn": "Rice & Beef Patties (Kadinbudu Kofte)",
+    "category": "dish",
+    "kcal100": 215,
+    "protein100": 12.8,
+    "carbs100": 14.5,
+    "fat100": 11.8,
+    "fiber100": 0.8,
+    "servingG": 160,
+    "servingLabel": "160 g (2 adet)",
+    "keywords": [
+      "kadınbudu",
+      "köfte"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-icli-kofte",
+    "name": "İçli Köfte (Haşlama / Kızartma)",
+    "nameEn": "Stuffed Bulgur Croquette (Kibbeh / Icli Kofte)",
+    "category": "dish",
+    "kcal100": 235,
+    "protein100": 10.5,
+    "carbs100": 22,
+    "fat100": 11.8,
+    "fiber100": 2.4,
+    "servingG": 150,
+    "servingLabel": "150 g (2 adet)",
+    "keywords": [
+      "içli köfte",
+      "bulgur",
+      "kıyma"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-mercimek-koftesi",
+    "name": "Mercimek Köftesi",
+    "nameEn": "Red Lentil & Bulgur Patties",
+    "category": "dish",
+    "kcal100": 156,
+    "protein100": 6.4,
+    "carbs100": 23.8,
+    "fat100": 3.9,
+    "fiber100": 4.1,
+    "servingG": 180,
+    "servingLabel": "180 g (6 adet)",
+    "keywords": [
+      "mercimek köftesi",
+      "mercimek",
+      "bulgur"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kisir",
+    "name": "Kısır (Nar Ekşili Bulgur Salatası)",
+    "nameEn": "Turkish Bulgur Salad (Kisir)",
+    "category": "dish",
+    "kcal100": 148,
+    "protein100": 3.6,
+    "carbs100": 24.2,
+    "fat100": 4.2,
+    "fiber100": 3.5,
+    "servingG": 200,
+    "servingLabel": "200 g (1 kase)",
+    "keywords": [
+      "kısır",
+      "bulgur",
+      "salata"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-zeytinyagli-taze-fasulye",
+    "name": "Zeytinyağlı Taze Fasulye",
+    "nameEn": "Green Beans in Olive Oil",
+    "category": "dish",
+    "kcal100": 74,
+    "protein100": 1.9,
+    "carbs100": 7.4,
+    "fat100": 4.1,
+    "fiber100": 2.9,
+    "servingG": 220,
+    "servingLabel": "220 g (1 tabak)",
+    "keywords": [
+      "taze fasulye",
+      "zeytinyağlı",
+      "sebze"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-zeytinyagli-enginar",
+    "name": "Zeytinyağlı Enginar (Garnitürlü)",
+    "nameEn": "Artichokes in Olive Oil",
+    "category": "dish",
+    "kcal100": 88,
+    "protein100": 2.6,
+    "carbs100": 10.4,
+    "fat100": 4,
+    "fiber100": 3.8,
+    "servingG": 200,
+    "servingLabel": "200 g (2 çanak)",
+    "keywords": [
+      "enginar",
+      "zeytinyağlı",
+      "sebze"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-zeytinyagli-barbunya",
+    "name": "Zeytinyağlı Barbunya Pilaki",
+    "nameEn": "Borlotti Beans in Olive Oil (Barbunya Pilaki)",
+    "category": "dish",
+    "kcal100": 142,
+    "protein100": 6.4,
+    "carbs100": 17.8,
+    "fat100": 4.8,
+    "fiber100": 5.2,
+    "servingG": 200,
+    "servingLabel": "200 g (1 tabak)",
+    "keywords": [
+      "barbunya",
+      "pilaki",
+      "zeytinyağlı",
+      "baklagil"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-zeytinyagli-pirasa",
+    "name": "Zeytinyağlı Pırasa (Havuçlu)",
+    "nameEn": "Braised Leeks in Olive Oil",
+    "category": "dish",
+    "kcal100": 68,
+    "protein100": 1.4,
+    "carbs100": 7.6,
+    "fat100": 3.5,
+    "fiber100": 2.2,
+    "servingG": 220,
+    "servingLabel": "220 g (1 tabak)",
+    "keywords": [
+      "pırasa",
+      "zeytinyağlı",
+      "sebze"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-ispanak-yemegi",
+    "name": "Kıymalı Ispanak Yemeği",
+    "nameEn": "Spinach Stew with Minced Beef",
+    "category": "dish",
+    "kcal100": 92,
+    "protein100": 6.8,
+    "carbs100": 4.8,
+    "fat100": 5.1,
+    "fiber100": 2.4,
+    "servingG": 250,
+    "servingLabel": "250 g (1 tabak)",
+    "keywords": [
+      "ıspanak",
+      "kıymalı",
+      "sebze",
+      "demir"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kabak-mucver",
+    "name": "Kabak Mücveri (Fırın / Az Yağlı)",
+    "nameEn": "Baked Zucchini Fritters (Mucver)",
+    "category": "dish",
+    "kcal100": 135,
+    "protein100": 5.4,
+    "carbs100": 13.2,
+    "fat100": 6.8,
+    "fiber100": 1.8,
+    "servingG": 180,
+    "servingLabel": "180 g (3 adet)",
+    "keywords": [
+      "mücver",
+      "kabak"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-yaprak-sarma",
+    "name": "Zeytinyağlı Yaprak Sarma",
+    "nameEn": "Stuffed Grape Leaves (Dolma / Sarma)",
+    "category": "dish",
+    "kcal100": 168,
+    "protein100": 3.2,
+    "carbs100": 24.5,
+    "fat100": 6.2,
+    "fiber100": 2.6,
+    "servingG": 150,
+    "servingLabel": "150 g (6 adet)",
+    "keywords": [
+      "yaprak sarma",
+      "dolma",
+      "zeytinyağlı"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-etli-biber-dolmasi",
+    "name": "Kıymalı Biber Dolması",
+    "nameEn": "Stuffed Bell Peppers with Minced Beef",
+    "category": "dish",
+    "kcal100": 122,
+    "protein100": 7.4,
+    "carbs100": 11.2,
+    "fat100": 5.2,
+    "fiber100": 1.8,
+    "servingG": 240,
+    "servingLabel": "240 g (2 adet)",
+    "keywords": [
+      "biber dolması",
+      "dolma",
+      "kıymalı"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-manti",
+    "name": "Kayseri Mantısı (Yoğurtlu)",
+    "nameEn": "Turkish Beef Dumplings with Yogurt (Manti)",
+    "category": "dish",
+    "kcal100": 195,
+    "protein100": 9.4,
+    "carbs100": 25.8,
+    "fat100": 5.8,
+    "fiber100": 1.4,
+    "servingG": 280,
+    "servingLabel": "280 g (1 tabak)",
+    "keywords": [
+      "mantı",
+      "yoğurtlu",
+      "hamur"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-kusbasili-pide",
+    "name": "Kuşbaşılı Pide",
+    "nameEn": "Diced Beef Turkish Pide",
+    "category": "dish",
+    "kcal100": 242,
+    "protein100": 15.2,
+    "carbs100": 28.5,
+    "fat100": 7.4,
+    "fiber100": 1.6,
+    "servingG": 280,
+    "servingLabel": "280 g (1 porsiyon)",
+    "keywords": [
+      "pide",
+      "kuşbaşılı"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-adana-kebap",
+    "name": "Adana / Urfa Kebap (Porsiyon)",
+    "nameEn": "Adana Minced Lamb/Beef Skewered Kebab",
+    "category": "meat",
+    "kcal100": 265,
+    "protein100": 21.5,
+    "carbs100": 1.8,
+    "fat100": 19,
+    "fiber100": 0.4,
+    "servingG": 180,
+    "servingLabel": "180 g (1 şiş porsiyon)",
+    "keywords": [
+      "adana",
+      "urfa",
+      "kebap",
+      "ızgara"
+    ],
+    "sodium100": 380
+  },
+  {
+    "id": "tr-tavuk-sis",
+    "name": "Tavuk Şiş (Izgara)",
+    "nameEn": "Grilled Chicken Shish Kebab",
+    "category": "meat",
+    "kcal100": 158,
+    "protein100": 27.5,
+    "carbs100": 1.2,
+    "fat100": 4.6,
+    "fiber100": 0.2,
+    "servingG": 200,
+    "servingLabel": "200 g (1 porsiyon)",
+    "keywords": [
+      "tavuk şiş",
+      "ızgara",
+      "kebap"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-yaprak-doner",
+    "name": "Et Döner (Porsiyon, Ekmeksiz)",
+    "nameEn": "Sliced Beef/Lamb Doner Kebab (Meat Only)",
+    "category": "meat",
+    "kcal100": 238,
+    "protein100": 24.5,
+    "carbs100": 1.5,
+    "fat100": 14.8,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 porsiyon)",
+    "keywords": [
+      "döner",
+      "et döner",
+      "iskender"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-tavuk-doner",
+    "name": "Tavuk Döner (Porsiyon, Ekmeksiz)",
+    "nameEn": "Sliced Chicken Doner Kebab (Meat Only)",
+    "category": "meat",
+    "kcal100": 185,
+    "protein100": 25,
+    "carbs100": 1.8,
+    "fat100": 8.6,
+    "fiber100": 0,
+    "servingG": 150,
+    "servingLabel": "150 g (1 porsiyon)",
+    "keywords": [
+      "tavuk döner",
+      "döner"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-dana-antrikot",
+    "name": "Dana Antrikot (Izgara)",
+    "nameEn": "Grilled Ribeye Steak",
+    "category": "meat",
+    "kcal100": 248,
+    "protein100": 26.5,
+    "carbs100": 0,
+    "fat100": 15.4,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 dilim)",
+    "keywords": [
+      "antrikot",
+      "bonfile",
+      "steak",
+      "dana"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-dana-ciger",
+    "name": "Arnavut Ciğeri / Izgara Dana Ciğer",
+    "nameEn": "Beef Liver (Grilled / Pan)",
+    "category": "meat",
+    "kcal100": 175,
+    "protein100": 26,
+    "carbs100": 4.2,
+    "fat100": 5.5,
+    "fiber100": 0,
+    "servingG": 180,
+    "servingLabel": "180 g (1 porsiyon)",
+    "keywords": [
+      "ciğer",
+      "dana ciğer",
+      "demir",
+      "b12"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-kuzu-pirzola",
+    "name": "Kuzu Pirzola (Izgara)",
+    "nameEn": "Grilled Lamb Chops",
+    "category": "meat",
+    "kcal100": 276,
+    "protein100": 24,
+    "carbs100": 0,
+    "fat100": 19.8,
+    "fiber100": 0,
+    "servingG": 180,
+    "servingLabel": "180 g (4 kalem)",
+    "keywords": [
+      "kuzu",
+      "pirzola",
+      "et"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-pastirma",
+    "name": "Kayseri Pastırması (Çemensiz / Çemenli)",
+    "nameEn": "Turkish Cured Beef (Pastirma)",
+    "category": "meat",
+    "kcal100": 250,
+    "protein100": 38,
+    "carbs100": 1.5,
+    "fat100": 10.2,
+    "fiber100": 0,
+    "servingG": 50,
+    "servingLabel": "50 g (4-5 dilim)",
+    "keywords": [
+      "pastırma",
+      "kahvaltı",
+      "kurutulmuş et"
+    ],
+    "sodium100": 1100
+  },
+  {
+    "id": "tr-dana-sucuk",
+    "name": "Dana Kangal Sucuk",
+    "nameEn": "Turkish Spicy Beef Sausage (Sucuk)",
+    "category": "meat",
+    "kcal100": 395,
+    "protein100": 18.5,
+    "carbs100": 2,
+    "fat100": 34.5,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (6-8 dilim)",
+    "keywords": [
+      "sucuk",
+      "kahvaltı"
+    ],
+    "sodium100": 1100
+  },
+  {
+    "id": "tr-hindi-fume",
+    "name": "Hindi Füme (Dilimli)",
+    "nameEn": "Smoked Turkey Breast Slices",
+    "category": "meat",
+    "kcal100": 108,
+    "protein100": 21,
+    "carbs100": 1.8,
+    "fat100": 1.6,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (1 paket)",
+    "barcode": "8690572001011",
+    "keywords": [
+      "hindi füme",
+      "polonez",
+      "banvit",
+      "diyet",
+      "sandviç"
+    ],
+    "sodium100": 1100
+  },
+  {
+    "id": "tr-cupra-izgara",
+    "name": "Çupra (Fırın / Izgara)",
+    "nameEn": "Grilled Sea Bream (Cupra)",
+    "category": "meat",
+    "kcal100": 145,
+    "protein100": 20.5,
+    "carbs100": 0,
+    "fat100": 6.6,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 g (1 balık)",
+    "keywords": [
+      "çupra",
+      "balık",
+      "deniz",
+      "omega"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-levrek-izgara",
+    "name": "Levrek (Fırın / Izgara)",
+    "nameEn": "Grilled Sea Bass (Levrek)",
+    "category": "meat",
+    "kcal100": 124,
+    "protein100": 23.6,
+    "carbs100": 0,
+    "fat100": 2.8,
+    "fiber100": 0,
+    "servingG": 250,
+    "servingLabel": "250 g (1 balık)",
+    "keywords": [
+      "levrek",
+      "balık",
+      "diyet"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-hamsi-bugulama",
+    "name": "Karadeniz Hamsi (Fırın / Buğulama)",
+    "nameEn": "Baked Black Sea Anchovies (Hamsi)",
+    "category": "meat",
+    "kcal100": 156,
+    "protein100": 22,
+    "carbs100": 0.5,
+    "fat100": 7.2,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 porsiyon)",
+    "keywords": [
+      "hamsi",
+      "balık",
+      "omega3"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-sardalya",
+    "name": "Sardalya / İstavrit (Izgara)",
+    "nameEn": "Grilled Sardines",
+    "category": "meat",
+    "kcal100": 182,
+    "protein100": 21.8,
+    "carbs100": 0,
+    "fat100": 10.2,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 g (1 porsiyon)",
+    "keywords": [
+      "sardalya",
+      "istavrit",
+      "balık"
+    ],
+    "sodium100": 360
+  },
+  {
+    "id": "tr-dardanel-ton-light",
+    "name": "Dardanel Light Ton Balığı (Suda)",
+    "nameEn": "Canned Light Tuna in Water",
+    "category": "meat",
+    "kcal100": 102,
+    "protein100": 24.5,
+    "carbs100": 0,
+    "fat100": 0.8,
+    "fiber100": 0,
+    "servingG": 100,
+    "servingLabel": "100 g (1 kutu süzülmüş)",
+    "barcode": "8690567000104",
+    "keywords": [
+      "ton balığı",
+      "dardanel",
+      "light",
+      "suda",
+      "tuna"
+    ],
+    "sodium100": 360
+  },
+  {
+    "id": "tr-ezine-peyniri",
+    "name": "Ezine Tam Yağlı Beyaz Peynir",
+    "nameEn": "Ezine Full-Fat Feta Cheese",
+    "category": "dairy",
+    "kcal100": 289,
+    "protein100": 17.5,
+    "carbs100": 1.8,
+    "fat100": 23.5,
+    "fiber100": 0,
+    "servingG": 45,
+    "servingLabel": "45 g (1.5 dilim)",
+    "keywords": [
+      "ezine",
+      "beyaz peynir",
+      "peynir",
+      "kahvaltı"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-light-beyaz-peynir",
+    "name": "Light Beyaz Peynir (Yarım Yağlı)",
+    "nameEn": "Low-Fat White Feta Cheese",
+    "category": "dairy",
+    "kcal100": 168,
+    "protein100": 20.5,
+    "carbs100": 2.4,
+    "fat100": 8.5,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (2 dilim)",
+    "keywords": [
+      "light peynir",
+      "beyaz peynir",
+      "diyet"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-tulum-peyniri",
+    "name": "Erzincan / İzmir Tulum Peyniri",
+    "nameEn": "Turkish Aged Tulum Cheese",
+    "category": "dairy",
+    "kcal100": 335,
+    "protein100": 22,
+    "carbs100": 1.5,
+    "fat100": 26.8,
+    "fiber100": 0,
+    "servingG": 40,
+    "servingLabel": "40 g (1 porsiyon)",
+    "keywords": [
+      "tulum",
+      "peynir"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-hellim-peyniri",
+    "name": "Hellim Peyniri (Izgara)",
+    "nameEn": "Grilled Halloumi Cheese",
+    "category": "dairy",
+    "kcal100": 322,
+    "protein100": 21.5,
+    "carbs100": 2,
+    "fat100": 25.4,
+    "fiber100": 0,
+    "servingG": 60,
+    "servingLabel": "60 g (2 dilim)",
+    "keywords": [
+      "hellim",
+      "halloumi",
+      "peynir",
+      "salata"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-cokelek-peyniri",
+    "name": "Çökelek / Keş Peyniri (Yağsız)",
+    "nameEn": "Turkish Dry Curd Cheese (Cokelek)",
+    "category": "dairy",
+    "kcal100": 118,
+    "protein100": 23.5,
+    "carbs100": 2.5,
+    "fat100": 1.6,
+    "fiber100": 0,
+    "servingG": 80,
+    "servingLabel": "80 g (4 yemek kaşığı)",
+    "keywords": [
+      "çökelek",
+      "lor",
+      "peynir",
+      "yüksek protein"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-dil-peyniri",
+    "name": "Dil Peyniri / Çeçil Peyniri",
+    "nameEn": "Turkish String Cheese (Dil Peyniri)",
+    "category": "dairy",
+    "kcal100": 278,
+    "protein100": 23,
+    "carbs100": 1.5,
+    "fat100": 20,
+    "fiber100": 0,
+    "servingG": 50,
+    "servingLabel": "50 g (1 porsiyon)",
+    "keywords": [
+      "dil peyniri",
+      "çeçil",
+      "peynir"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-pinar-protein-sut-kakaolu",
+    "name": "Pınar / İçim Protein Süt (Kakaolu / Vanilyalı 500ml)",
+    "nameEn": "High-Protein Flavored Milk (27g Protein)",
+    "category": "dairy",
+    "kcal100": 60,
+    "protein100": 5.4,
+    "carbs100": 5.6,
+    "fat100": 1.5,
+    "fiber100": 0.4,
+    "servingG": 500,
+    "servingLabel": "500 ml (1 şişe = 27g protein)",
+    "barcode": null,
+    "keywords": [
+      "protein süt",
+      "pınar",
+      "içim",
+      "27g",
+      "süt"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-pinar-protein-yogurt",
+    "name": "Yüksek Proteinli Süzme Yoğurt (Quark)",
+    "nameEn": "High-Protein Strained Yogurt / Quark",
+    "category": "dairy",
+    "kcal100": 76,
+    "protein100": 10.5,
+    "carbs100": 4.2,
+    "fat100": 1.8,
+    "fiber100": 0,
+    "servingG": 165,
+    "servingLabel": "165 g (1 kase)",
+    "barcode": "8690526098128",
+    "keywords": [
+      "protein yoğurt",
+      "quark",
+      "süzme",
+      "yoğurt"
+    ],
+    "sodium100": 140
+  },
+  {
+    "id": "tr-yarim-yagli-sut",
+    "name": "Yarım Yağlı Süt (%1.5 Yağ)",
+    "nameEn": "Semi-Skimmed Milk (1.5%)",
+    "category": "dairy",
+    "kcal100": 47,
+    "protein100": 3.2,
+    "carbs100": 4.8,
+    "fat100": 1.5,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 ml (1 su bardağı)",
+    "keywords": [
+      "süt",
+      "yarım yağlı",
+      "laktozsuz",
+      "milk"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-laktozsuz-sut",
+    "name": "Laktozsuz Süt",
+    "nameEn": "Lactose-Free Milk",
+    "category": "dairy",
+    "kcal100": 46,
+    "protein100": 3.1,
+    "carbs100": 4.7,
+    "fat100": 1.5,
+    "fiber100": 0,
+    "servingG": 200,
+    "servingLabel": "200 ml (1 bardak)",
+    "keywords": [
+      "laktozsuz",
+      "süt",
+      "milk"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-kaymak",
+    "name": "Manda / İnek Kaymağı",
+    "nameEn": "Turkish Clotted Cream (Kaymak)",
+    "category": "dairy",
+    "kcal100": 580,
+    "protein100": 2.2,
+    "carbs100": 2.8,
+    "fat100": 62,
+    "fiber100": 0,
+    "servingG": 25,
+    "servingLabel": "25 g (1 tatlı kaşığı)",
+    "keywords": [
+      "kaymak",
+      "kahvaltı"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-sahanda-yumurta",
+    "name": "Sahanda Yumurta (Tereyağlı, 2 Adet)",
+    "nameEn": "Fried Eggs in Butter",
+    "category": "dairy",
+    "kcal100": 188,
+    "protein100": 12.2,
+    "carbs100": 0.8,
+    "fat100": 15,
+    "fiber100": 0,
+    "servingG": 115,
+    "servingLabel": "115 g (2 yumurtalı)",
+    "keywords": [
+      "sahanda yumurta",
+      "yumurta",
+      "kahvaltı"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-peynirli-omlet",
+    "name": "Beyaz Peynirli / Kaşarlı Omlet",
+    "nameEn": "Cheese Omelette",
+    "category": "dairy",
+    "kcal100": 196,
+    "protein100": 14.2,
+    "carbs100": 1.4,
+    "fat100": 14.8,
+    "fiber100": 0,
+    "servingG": 160,
+    "servingLabel": "160 g (1 porsiyon)",
+    "keywords": [
+      "omlet",
+      "yumurta",
+      "peynirli",
+      "kahvaltı"
+    ],
+    "sodium100": 680
+  },
+  {
+    "id": "tr-simit",
+    "name": "Sokak Simidi (Susamlı)",
+    "nameEn": "Turkish Sesame Bagel (Simit)",
+    "category": "grain",
+    "kcal100": 318,
+    "protein100": 10.2,
+    "carbs100": 54.5,
+    "fat100": 6.4,
+    "fiber100": 3.2,
+    "servingG": 100,
+    "servingLabel": "100 g (1 adet)",
+    "keywords": [
+      "simit",
+      "gevrek",
+      "susam",
+      "kahvaltı"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-peynirli-borek",
+    "name": "Su Böreği / Peynirli Tepsi Böreği",
+    "nameEn": "Turkish Cheese Pastry (Su Boregi)",
+    "category": "grain",
+    "kcal100": 265,
+    "protein100": 9.2,
+    "carbs100": 28.5,
+    "fat100": 12.6,
+    "fiber100": 1.4,
+    "servingG": 160,
+    "servingLabel": "160 g (1 dilim)",
+    "keywords": [
+      "börek",
+      "su böreği",
+      "peynirli"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-peynirli-gozleme",
+    "name": "Peynirli / Ispanaklı Gözleme",
+    "nameEn": "Turkish Stuffed Flatbread (Gozleme)",
+    "category": "grain",
+    "kcal100": 238,
+    "protein100": 8.8,
+    "carbs100": 31,
+    "fat100": 8.6,
+    "fiber100": 2,
+    "servingG": 200,
+    "servingLabel": "200 g (1 adet)",
+    "keywords": [
+      "gözleme",
+      "ıspanaklı",
+      "peynirli"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-lavas-ekmegi",
+    "name": "Tam Buğday Lavaş Ekmeği",
+    "nameEn": "Whole Wheat Lavash Wrap",
+    "category": "grain",
+    "kcal100": 278,
+    "protein100": 8.8,
+    "carbs100": 51,
+    "fat100": 3.6,
+    "fiber100": 5.4,
+    "servingG": 65,
+    "servingLabel": "65 g (1 adet dürüm lavaşı)",
+    "barcode": "8690548002110",
+    "keywords": [
+      "lavaş",
+      "dürüm",
+      "uno",
+      "tortilla"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-wasabread",
+    "name": "Wasa Gevrek Ekmek (Original / Fibre)",
+    "nameEn": "Crispbread (Wasa)",
+    "category": "grain",
+    "kcal100": 334,
+    "protein100": 10.5,
+    "carbs100": 60,
+    "fat100": 2.5,
+    "fiber100": 16,
+    "servingG": 30,
+    "servingLabel": "30 g (3 dilim)",
+    "barcode": "7300400118101",
+    "keywords": [
+      "wasa",
+      "kraker",
+      "diyet ekmek",
+      "lifli"
+    ],
+    "sodium100": 460
+  },
+  {
+    "id": "tr-irmik",
+    "name": "İrmik (Buğday İrmiği)",
+    "nameEn": "Semolina",
+    "category": "grain",
+    "kcal100": 360,
+    "protein100": 12.5,
+    "carbs100": 72.8,
+    "fat100": 1.1,
+    "fiber100": 3.9,
+    "servingG": 50,
+    "servingLabel": "50 g (porsiyon)",
+    "keywords": [
+      "irmik",
+      "buğday"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-karabugday-haslama",
+    "name": "Karabuğday (Greçka, Haşlanmış)",
+    "nameEn": "Boiled Buckwheat (Grechka)",
+    "category": "grain",
+    "kcal100": 110,
+    "protein100": 4.2,
+    "carbs100": 21.3,
+    "fat100": 0.9,
+    "fiber100": 2.7,
+    "servingG": 180,
+    "servingLabel": "180 g (1 tabak)",
+    "keywords": [
+      "karabuğday",
+      "greçka",
+      "glutensiz",
+      "pilav"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kinoa-haslama",
+    "name": "Kinoa (Haşlanmış)",
+    "nameEn": "Cooked Quinoa",
+    "category": "grain",
+    "kcal100": 120,
+    "protein100": 4.4,
+    "carbs100": 21.3,
+    "fat100": 1.9,
+    "fiber100": 2.8,
+    "servingG": 160,
+    "servingLabel": "160 g (1 kase)",
+    "keywords": [
+      "kinoa",
+      "quinoa",
+      "salata"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kumpir-sade",
+    "name": "Fırınlanmış Kumpirlik Patates (Sade)",
+    "nameEn": "Baked Jacket Potato",
+    "category": "grain",
+    "kcal100": 93,
+    "protein100": 2.5,
+    "carbs100": 21,
+    "fat100": 0.2,
+    "fiber100": 2.2,
+    "servingG": 300,
+    "servingLabel": "300 g (1 büyük boy)",
+    "keywords": [
+      "patates",
+      "fırın",
+      "kumpir"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-sutlac",
+    "name": "Fırın Sütlaç",
+    "nameEn": "Baked Rice Pudding (Sutlac)",
+    "category": "grain",
+    "kcal100": 138,
+    "protein100": 3.8,
+    "carbs100": 23.5,
+    "fat100": 3.2,
+    "fiber100": 0.2,
+    "servingG": 200,
+    "servingLabel": "200 g (1 kase)",
+    "keywords": [
+      "sütlaç",
+      "tatlı",
+      "sütlü"
+    ],
+    "sodium100": 48
+  },
+  {
+    "id": "tr-kazandibi",
+    "name": "Kazandibi / Tavukgöğsü Tatlısı",
+    "nameEn": "Caramelized Milk Pudding (Kazandibi)",
+    "category": "grain",
+    "kcal100": 152,
+    "protein100": 4.1,
+    "carbs100": 26.8,
+    "fat100": 3.4,
+    "fiber100": 0,
+    "servingG": 180,
+    "servingLabel": "180 g (1 porsiyon)",
+    "keywords": [
+      "kazandibi",
+      "tatlı",
+      "sütlü"
+    ],
+    "sodium100": 75
+  },
+  {
+    "id": "tr-gullac",
+    "name": "Güllaç (Cevizli)",
+    "nameEn": "Rosewater Milk Pastry with Walnuts (Gullac)",
+    "category": "grain",
+    "kcal100": 165,
+    "protein100": 4.6,
+    "carbs100": 24.5,
+    "fat100": 5.4,
+    "fiber100": 0.8,
+    "servingG": 180,
+    "servingLabel": "180 g (1 dilim)",
+    "keywords": [
+      "güllaç",
+      "tatlı",
+      "sütlü"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-asure",
+    "name": "Aşure (Bol Kuruyemişli)",
+    "nameEn": "Noah's Pudding (Asure)",
+    "category": "grain",
+    "kcal100": 178,
+    "protein100": 4.8,
+    "carbs100": 31,
+    "fat100": 3.8,
+    "fiber100": 3.2,
+    "servingG": 220,
+    "servingLabel": "220 g (1 kase)",
+    "keywords": [
+      "aşure",
+      "buğday",
+      "tatlı"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-tahin-pekmez",
+    "name": "Tahin & Üzüm/Keçiboynuzu Pekmezi Karışımı",
+    "nameEn": "Tahini & Grape Molasses Mix",
+    "category": "fat",
+    "kcal100": 445,
+    "protein100": 9.2,
+    "carbs100": 42,
+    "fat100": 26.5,
+    "fiber100": 3,
+    "servingG": 40,
+    "servingLabel": "40 g (2 yemek kaşığı)",
+    "keywords": [
+      "tahin",
+      "pekmez",
+      "enerji",
+      "kahvaltı"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-antep-fistigi",
+    "name": "Antep Fıstığı (Kavrulmuş İç)",
+    "nameEn": "Pistachios",
+    "category": "fat",
+    "kcal100": 562,
+    "protein100": 20.2,
+    "carbs100": 27.5,
+    "fat100": 45.3,
+    "fiber100": 10.3,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "keywords": [
+      "antep fıstığı",
+      "fıstık",
+      "kuruyemiş"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kaju",
+    "name": "Kaju Fıstığı (Çiğ / Kavrulmuş)",
+    "nameEn": "Cashew Nuts",
+    "category": "fat",
+    "kcal100": 553,
+    "protein100": 18.2,
+    "carbs100": 30.2,
+    "fat100": 43.8,
+    "fiber100": 3.3,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "keywords": [
+      "kaju",
+      "cashew",
+      "kuruyemiş"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kabak-cekirdegi",
+    "name": "Kabak Çekirdeği İçi",
+    "nameEn": "Pumpkin Seeds",
+    "category": "fat",
+    "kcal100": 559,
+    "protein100": 30.2,
+    "carbs100": 10.7,
+    "fat100": 49,
+    "fiber100": 6,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "keywords": [
+      "kabak çekirdeği",
+      "çinko",
+      "magnezyum",
+      "kuruyemiş"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-ay-cekirdegi",
+    "name": "Ay Çekirdeği İçi",
+    "nameEn": "Sunflower Seeds",
+    "category": "fat",
+    "kcal100": 584,
+    "protein100": 20.8,
+    "carbs100": 20,
+    "fat100": 51.5,
+    "fiber100": 8.6,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "keywords": [
+      "ay çekirdeği",
+      "çekirdek"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-yesil-zeytin",
+    "name": "Yeşil Kırma / Çizik Zeytin",
+    "nameEn": "Green Olives",
+    "category": "fat",
+    "kcal100": 145,
+    "protein100": 1.2,
+    "carbs100": 3.8,
+    "fat100": 15.3,
+    "fiber100": 3.3,
+    "servingG": 35,
+    "servingLabel": "35 g (8-10 adet)",
+    "keywords": [
+      "yeşil zeytin",
+      "zeytin",
+      "kahvaltı"
+    ],
+    "sodium100": 1450
+  },
+  {
+    "id": "tr-chia-tohumu",
+    "name": "Chia / Keten Tohumu",
+    "nameEn": "Chia / Flax Seeds",
+    "category": "fat",
+    "kcal100": 486,
+    "protein100": 16.5,
+    "carbs100": 42.1,
+    "fat100": 30.7,
+    "fiber100": 34.4,
+    "servingG": 15,
+    "servingLabel": "15 g (1 yemek kaşığı)",
+    "keywords": [
+      "chia",
+      "keten tohumu",
+      "lif",
+      "omega3"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-findik-ezmesi",
+    "name": "Şekersiz %100 Fındık Ezmesi",
+    "nameEn": "100% Hazelnut Butter",
+    "category": "fat",
+    "kcal100": 628,
+    "protein100": 15,
+    "carbs100": 16.7,
+    "fat100": 60.8,
+    "fiber100": 9.7,
+    "servingG": 25,
+    "servingLabel": "25 g (1 yemek kaşığı)",
+    "keywords": [
+      "fındık ezmesi",
+      "fındık",
+      "sağlıklı yağ"
+    ],
+    "sodium100": 12
+  },
+  {
+    "id": "tr-cilek",
+    "name": "Çilek (Taze)",
+    "nameEn": "Fresh Strawberries",
+    "category": "fruit",
+    "kcal100": 32,
+    "protein100": 0.7,
+    "carbs100": 7.7,
+    "fat100": 0.3,
+    "fiber100": 2,
+    "servingG": 150,
+    "servingLabel": "150 g (1 kase)",
+    "keywords": [
+      "çilek",
+      "meyve",
+      "strawberry"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-portakal",
+    "name": "Portakal / Mandalina",
+    "nameEn": "Orange / Mandarin",
+    "category": "fruit",
+    "kcal100": 47,
+    "protein100": 0.9,
+    "carbs100": 11.8,
+    "fat100": 0.1,
+    "fiber100": 2.4,
+    "servingG": 180,
+    "servingLabel": "180 g (1 orta boy)",
+    "keywords": [
+      "portakal",
+      "mandalina",
+      "c vitamini",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kivi",
+    "name": "Kivi",
+    "nameEn": "Kiwifruit",
+    "category": "fruit",
+    "kcal100": 61,
+    "protein100": 1.1,
+    "carbs100": 14.7,
+    "fat100": 0.5,
+    "fiber100": 3,
+    "servingG": 140,
+    "servingLabel": "140 g (2 adet)",
+    "keywords": [
+      "kivi",
+      "meyve",
+      "c vitamini"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-karpuz",
+    "name": "Karpuz",
+    "nameEn": "Watermelon",
+    "category": "fruit",
+    "kcal100": 30,
+    "protein100": 0.6,
+    "carbs100": 7.6,
+    "fat100": 0.2,
+    "fiber100": 0.4,
+    "servingG": 250,
+    "servingLabel": "250 g (2 üçgen dilim)",
+    "keywords": [
+      "karpuz",
+      "meyve",
+      "yaz"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kavun",
+    "name": "Kavun (Kırkağaç / Ananas)",
+    "nameEn": "Sweet Melon",
+    "category": "fruit",
+    "kcal100": 34,
+    "protein100": 0.8,
+    "carbs100": 8.2,
+    "fat100": 0.2,
+    "fiber100": 0.9,
+    "servingG": 200,
+    "servingLabel": "200 g (2 dilim)",
+    "keywords": [
+      "kavun",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-seftali",
+    "name": "Şeftali / Nektarin",
+    "nameEn": "Peach / Nectarine",
+    "category": "fruit",
+    "kcal100": 39,
+    "protein100": 0.9,
+    "carbs100": 9.5,
+    "fat100": 0.3,
+    "fiber100": 1.5,
+    "servingG": 160,
+    "servingLabel": "160 g (1 büyük boy)",
+    "keywords": [
+      "şeftali",
+      "nektarin",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-armut",
+    "name": "Deveci / Santa Maria Armut",
+    "nameEn": "Pear",
+    "category": "fruit",
+    "kcal100": 57,
+    "protein100": 0.4,
+    "carbs100": 15.2,
+    "fat100": 0.1,
+    "fiber100": 3.1,
+    "servingG": 180,
+    "servingLabel": "180 g (1 orta boy)",
+    "keywords": [
+      "armut",
+      "meyve",
+      "lif"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kuru-kayisi",
+    "name": "Malatya Kuru Kayısı / Gün Kurusu",
+    "nameEn": "Dried Apricots",
+    "category": "fruit",
+    "kcal100": 241,
+    "protein100": 3.4,
+    "carbs100": 62.6,
+    "fat100": 0.5,
+    "fiber100": 7.3,
+    "servingG": 40,
+    "servingLabel": "40 g (4 adet)",
+    "keywords": [
+      "kuru kayısı",
+      "gün kurusu",
+      "potasyum"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kuru-incir",
+    "name": "Aydın Kuru İncir",
+    "nameEn": "Dried Figs",
+    "category": "fruit",
+    "kcal100": 249,
+    "protein100": 3.3,
+    "carbs100": 63.9,
+    "fat100": 0.9,
+    "fiber100": 9.8,
+    "servingG": 40,
+    "servingLabel": "40 g (2 adet)",
+    "keywords": [
+      "kuru incir",
+      "incir",
+      "lif"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kuru-uzum",
+    "name": "Çekirdeksiz Kuru Üzüm",
+    "nameEn": "Raisins",
+    "category": "fruit",
+    "kcal100": 299,
+    "protein100": 3.1,
+    "carbs100": 79.2,
+    "fat100": 0.5,
+    "fiber100": 3.7,
+    "servingG": 30,
+    "servingLabel": "30 g (1 avuç)",
+    "keywords": [
+      "kuru üzüm",
+      "üzüm",
+      "enerji"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-nar",
+    "name": "Taze Nar Taneleri",
+    "nameEn": "Pomegranate Arils",
+    "category": "fruit",
+    "kcal100": 83,
+    "protein100": 1.7,
+    "carbs100": 18.7,
+    "fat100": 1.2,
+    "fiber100": 4,
+    "servingG": 150,
+    "servingLabel": "150 g (1 kase)",
+    "keywords": [
+      "nar",
+      "antioksidan",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kiraz",
+    "name": "Kiraz",
+    "nameEn": "Sweet Cherries",
+    "category": "fruit",
+    "kcal100": 63,
+    "protein100": 1.1,
+    "carbs100": 16,
+    "fat100": 0.2,
+    "fiber100": 2.1,
+    "servingG": 150,
+    "servingLabel": "150 g (1 kase)",
+    "keywords": [
+      "kiraz",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-erik",
+    "name": "Yeşil Can Erik",
+    "nameEn": "Green Plums",
+    "category": "fruit",
+    "kcal100": 46,
+    "protein100": 0.7,
+    "carbs100": 11.4,
+    "fat100": 0.3,
+    "fiber100": 1.4,
+    "servingG": 150,
+    "servingLabel": "150 g (1 kase)",
+    "keywords": [
+      "erik",
+      "can erik",
+      "meyve"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-bcaa-eaa",
+    "name": "BCAA / EAA Amino Asit Tozu",
+    "nameEn": "BCAA / EAA Powder",
+    "category": "supplement",
+    "kcal100": 320,
+    "protein100": 80,
+    "carbs100": 0,
+    "fat100": 0,
+    "fiber100": 0,
+    "servingG": 10,
+    "servingLabel": "10 g (1 ölçek)",
+    "keywords": [
+      "bcaa",
+      "eaa",
+      "amino asit",
+      "intraworkout"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-protein-bar",
+    "name": "Yüksek Proteinli Sporcu Barı (%33 Protein)",
+    "nameEn": "High-Protein Sports Bar",
+    "category": "supplement",
+    "kcal100": 370,
+    "protein100": 33,
+    "carbs100": 34,
+    "fat100": 11,
+    "fiber100": 6,
+    "servingG": 60,
+    "servingLabel": "60 g (1 bar = 20g protein)",
+    "barcode": "8690999001038",
+    "keywords": [
+      "protein bar",
+      "züber",
+      "fellas",
+      "hardline",
+      "ara öğün"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-kolajen-peptit",
+    "name": "Hidrolize Kolajen Peptit Tozu (Tip 1-2-3)",
+    "nameEn": "Hydrolyzed Collagen Peptides",
+    "category": "supplement",
+    "kcal100": 360,
+    "protein100": 90,
+    "carbs100": 0,
+    "fat100": 0,
+    "fiber100": 0,
+    "servingG": 10,
+    "servingLabel": "10 g (1 ölçek)",
+    "keywords": [
+      "kolajen",
+      "collagen",
+      "eklem",
+      "tendon"
+    ],
+    "sodium100": 25
+  },
+  {
+    "id": "tr-preworkout-toz",
+    "name": "Pre-Workout (Sitrülin + Beta-Alanin + Kafein)",
+    "nameEn": "Pre-Workout Powder",
+    "category": "supplement",
+    "kcal100": 260,
+    "protein100": 55,
+    "carbs100": 10,
+    "fat100": 0,
+    "fiber100": 0,
+    "servingG": 15,
+    "servingLabel": "15 g (1 ölçek)",
+    "keywords": [
+      "preworkout",
+      "sitrülin",
+      "beta alanin",
+      "pump",
+      "kafein"
+    ],
+    "sodium100": 25
+  }
+]

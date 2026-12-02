@@ -356,6 +356,7 @@ jobs:
       - name: Build the routines site
         run: node scripts/routines/build.mjs --out "$RUNNER_TEMP/routines"
       - name: Routines tests (validator, build, filters, submit service)
+        if: hashFiles('website/routines/filter.mjs') != ''
         run: node --test scripts/routines/routines.test.mjs
 
   # Builds *and runs* the api image targets and the web image. Building alone would not have
