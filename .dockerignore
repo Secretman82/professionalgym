@@ -1,7 +1,7 @@
 **/node_modules
 frontend/dist
-media
-data
+/media
+/data
 .env
 .git
 *.log
