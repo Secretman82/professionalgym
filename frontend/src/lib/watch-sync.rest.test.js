@@ -10,7 +10,7 @@ import {
   applyEvents, bindWatchActions, bindWatchAppActions, startWatchSync, _setWatchPluginForTest, _resetWatchSync,
 } from './watch-sync.js'
 
-const T = 1_800_000_000_000
+const T = Math.max(1_800_000_000_000, Date.now() + 86_400_000)
 beforeEach(() => { localStorage.clear(); _resetWatchSync() })
 
 const S1 = (over = {}) => ({

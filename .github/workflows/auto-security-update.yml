@@ -1,0 +1,70 @@
+name: Auto security updates
+
+# Runs every Monday shortly before Weekly audit (04:23 UTC) to apply non-breaking
+# npm security patches (package-lock.json only) across frontend, api, and mcp.
+# Only commits & pushes to main if lockfiles changed AND the build/checks stay green.
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # Mondays 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-security-update
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: 22
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Apply non-breaking npm security fixes
+        run: |
+          for d in frontend api mcp; do
+            echo "=== npm audit fix ($d) ==="
+            (cd "$d" && npm audit fix --package-lock-only --no-fund || true)
+          done
+
+      - name: Check for lockfile changes
+        id: diff
+        run: |
+          if git diff --quiet -- frontend/package-lock.json api/package-lock.json mcp/package-lock.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No lockfile updates needed."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- frontend/package-lock.json api/package-lock.json mcp/package-lock.json
+          fi
+
+      - name: Verify frontend build after patch
+        if: steps.diff.outputs.changed == 'true'
+        working-directory: frontend
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
+
+      - name: Verify shipped dependencies audit
+        if: steps.diff.outputs.changed == 'true'
+        run: node scripts/ci/deps-audit.mjs frontend api mcp
+
+      - name: Commit and push updated lockfiles
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend/package-lock.json api/package-lock.json mcp/package-lock.json
+          git commit -m "chore(deps): automated weekly security patch"
+          git push origin HEAD:main
